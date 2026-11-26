@@ -1,0 +1,23 @@
+{
+  "name": "neon-popup-book-remotion",
+  "version": "1.0.0",
+  "description": "Remotion 3D paper-craft pop-up book intro video for the Gemini 4 Neon model",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render src/index.ts NeonPopupBook out/neon-popup-book.mp4",
+    "still": "remotion still src/index.ts NeonPopupBook",
+    "upgrade": "remotion upgrade",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.286",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.286"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.3"
+  }
+}
