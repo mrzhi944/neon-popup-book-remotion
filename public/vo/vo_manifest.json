@@ -1,0 +1,142 @@
+[
+  {
+    "id": "vo_01",
+    "file": "vo/vo_01.wav",
+    "from": 4,
+    "end": 114,
+    "durSec": 2.865,
+    "windowSec": 3.667,
+    "overflowSec": -0.802,
+    "text": "面对复杂任务，普通模型只给泛泛答案"
+  },
+  {
+    "id": "vo_02",
+    "file": "vo/vo_02.wav",
+    "from": 120,
+    "end": 186,
+    "durSec": 1.962,
+    "windowSec": 2.2,
+    "overflowSec": -0.238,
+    "text": "而 Neon 把能力拆解协同"
+  },
+  {
+    "id": "vo_03",
+    "file": "vo/vo_03.wav",
+    "from": 188,
+    "end": 256,
+    "durSec": 1.751,
+    "windowSec": 2.267,
+    "overflowSec": -0.516,
+    "text": "凝聚成多维智能立体引擎"
+  },
+  {
+    "id": "vo_04",
+    "file": "vo/vo_04.wav",
+    "from": 258,
+    "end": 342,
+    "durSec": 1.721,
+    "windowSec": 2.8,
+    "overflowSec": -1.079,
+    "text": "它会从五个维度同步展开"
+  },
+  {
+    "id": "vo_05",
+    "file": "vo/vo_05.wav",
+    "from": 345,
+    "end": 418,
+    "durSec": 2.617,
+    "windowSec": 2.433,
+    "overflowSec": 0.184,
+    "text": "首先是深度推理，构建全局逻辑"
+  },
+  {
+    "id": "vo_06",
+    "file": "vo/vo_06.wav",
+    "from": 420,
+    "end": 492,
+    "durSec": 2.259,
+    "windowSec": 2.4,
+    "overflowSec": -0.141,
+    "text": "毫秒级极速响应，拆解推进"
+  },
+  {
+    "id": "vo_07",
+    "file": "vo/vo_07.wav",
+    "from": 495,
+    "end": 584,
+    "durSec": 2.668,
+    "windowSec": 2.967,
+    "overflowSec": -0.299,
+    "text": "原生多模态融合，视听代码一体理解"
+  },
+  {
+    "id": "vo_08",
+    "file": "vo/vo_08.wav",
+    "from": 586,
+    "end": 674,
+    "durSec": 3.339,
+    "windowSec": 2.933,
+    "overflowSec": 0.406,
+    "text": "自主工程能力，规划编码部署一气呵成"
+  },
+  {
+    "id": "vo_09",
+    "file": "vo/vo_09.wav",
+    "from": 676,
+    "end": 776,
+    "durSec": 3.104,
+    "windowSec": 3.333,
+    "overflowSec": -0.229,
+    "text": "超长上下文记忆，让全局信息始终一致"
+  },
+  {
+    "id": "vo_10",
+    "file": "vo/vo_10.wav",
+    "from": 780,
+    "end": 850,
+    "durSec": 2.036,
+    "windowSec": 2.333,
+    "overflowSec": -0.297,
+    "text": "多维协同往往能让 AI"
+  },
+  {
+    "id": "vo_11",
+    "file": "vo/vo_11.wav",
+    "from": 852,
+    "end": 912,
+    "durSec": 1.419,
+    "windowSec": 2.0,
+    "overflowSec": -0.581,
+    "text": "产出远超平均的作品"
+  },
+  {
+    "id": "vo_12",
+    "file": "vo/vo_12.wav",
+    "from": 914,
+    "end": 972,
+    "durSec": 1.387,
+    "windowSec": 1.933,
+    "overflowSec": -0.546,
+    "text": "在算力不再稀缺的今天"
+  },
+  {
+    "id": "vo_13",
+    "file": "vo/vo_13.wav",
+    "from": 974,
+    "end": 1038,
+    "durSec": 1.955,
+    "windowSec": 2.133,
+    "overflowSec": -0.178,
+    "text": "全栈架构意味着独特性"
+  },
+  {
+    "id": "vo_14",
+    "file": "vo/vo_14.wav",
+    "from": 1040,
+    "end": 1138,
+    "durSec": 2.113,
+    "windowSec": 3.267,
+    "overflowSec": -1.154,
+    "text": "也让 Gemini 4 Neon 脱颖而出"
+  }
+]

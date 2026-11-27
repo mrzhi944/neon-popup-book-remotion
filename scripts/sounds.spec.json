@@ -1,0 +1,227 @@
+{
+  "format": "wav",
+  "lufs": -15,
+  "sounds": [
+    {
+      "name": "bgm_warm",
+      "sound": "bed/warm",
+      "dur": 38.5,
+      "lufs": -26
+    },
+    {
+      "name": "card_slide_in",
+      "sound": "slide/paper",
+      "seed": 0,
+      "lufs": -16
+    },
+    {
+      "name": "card_slide_out",
+      "sound": "slide/paper",
+      "seed": 2,
+      "lufs": -16
+    },
+    {
+      "name": "crank_ratchet",
+      "sound": "keyboard/mechanical",
+      "events": 7,
+      "dur": 1.05,
+      "axes": { "hard": 0.25, "size": 0.3 },
+      "lufs": -17
+    },
+    {
+      "name": "stamp_reject",
+      "sound": "error/knock",
+      "axes": { "hard": 0.4, "size": 0.25 },
+      "lufs": -14
+    },
+    {
+      "name": "whoosh_exit",
+      "sound": "whoosh/sweep",
+      "axes": { "size": 0.2, "bright": -0.15 },
+      "lufs": -17
+    },
+    {
+      "name": "bubble_pop_1",
+      "sound": "note/kalimba",
+      "pitch": "C5",
+      "dur": 0.38,
+      "lufs": -17
+    },
+    {
+      "name": "bubble_pop_2",
+      "sound": "note/kalimba",
+      "pitch": "D5",
+      "dur": 0.38,
+      "lufs": -17
+    },
+    {
+      "name": "bubble_pop_3",
+      "sound": "note/kalimba",
+      "pitch": "E5",
+      "dur": 0.38,
+      "lufs": -17
+    },
+    {
+      "name": "bubble_pop_4",
+      "sound": "note/kalimba",
+      "pitch": "G5",
+      "dur": 0.38,
+      "lufs": -17
+    },
+    {
+      "name": "bubble_pop_5",
+      "sound": "note/kalimba",
+      "pitch": "A5",
+      "dur": 0.42,
+      "lufs": -17
+    },
+    {
+      "name": "sheet_stack",
+      "sound": "next/page",
+      "n": 5,
+      "axes": { "bright": 0.1 },
+      "lufs": -17
+    },
+    {
+      "name": "book_close",
+      "sound": "thump/door",
+      "axes": { "size": 0.2, "bright": -0.25, "hard": 0.2 },
+      "lufs": -14
+    },
+    {
+      "name": "book_open",
+      "sound": "rise/breath",
+      "dur": 0.85,
+      "axes": { "bright": 0.15 },
+      "lufs": -16
+    },
+    {
+      "name": "card_pop",
+      "sound": "receive/cork",
+      "n": 5,
+      "axes": { "bright": 0.2 },
+      "lufs": -16
+    },
+    {
+      "name": "backdrop_unfold",
+      "sound": "back/leaf",
+      "axes": { "size": 0.4, "energy": 0.2 },
+      "lufs": -15
+    },
+    {
+      "name": "agent_pop",
+      "sound": "like/pop",
+      "axes": { "bright": 0.25 },
+      "lufs": -16
+    },
+    {
+      "name": "accordion_unfold",
+      "sound": "next/page",
+      "events": 4,
+      "dur": 0.72,
+      "lufs": -16
+    },
+    {
+      "name": "mini_pop",
+      "sound": "notify/pop",
+      "n": 4,
+      "axes": { "bright": 0.2 },
+      "lufs": -16
+    },
+    {
+      "name": "style_flip",
+      "sound": "success/shutter",
+      "n": 4,
+      "axes": { "bright": 0.15 },
+      "lufs": -17
+    },
+    {
+      "name": "gramophone_chime",
+      "sound": "success/rise",
+      "voice": "marimba",
+      "pitch": "D5",
+      "lufs": -16
+    },
+    {
+      "name": "check_1",
+      "sound": "note/kalimba",
+      "pitch": "D5",
+      "dur": 0.35,
+      "axes": { "bright": 0.35 },
+      "lufs": -16
+    },
+    {
+      "name": "check_2",
+      "sound": "note/kalimba",
+      "pitch": "E5",
+      "dur": 0.35,
+      "axes": { "bright": 0.35 },
+      "lufs": -16
+    },
+    {
+      "name": "check_3",
+      "sound": "note/kalimba",
+      "pitch": "F#5",
+      "dur": 0.35,
+      "axes": { "bright": 0.35 },
+      "lufs": -16
+    },
+    {
+      "name": "check_4",
+      "sound": "note/kalimba",
+      "pitch": "A5",
+      "dur": 0.35,
+      "axes": { "bright": 0.35 },
+      "lufs": -16
+    },
+    {
+      "name": "check_5",
+      "sound": "note/kalimba",
+      "pitch": "D6",
+      "dur": 0.55,
+      "axes": { "bright": 0.45 },
+      "lufs": -15
+    },
+    {
+      "name": "camera_whoosh",
+      "sound": "whoosh/sweep",
+      "axes": { "size": 0.35, "bright": -0.2 },
+      "lufs": -17
+    },
+    {
+      "name": "neq_impact",
+      "sound": "title/bag",
+      "axes": { "hard": 0.35, "energy": 0.25 },
+      "lufs": -13
+    },
+    {
+      "name": "card_flutter_1",
+      "sound": "slide/paper",
+      "events": 6,
+      "dur": 1.15,
+      "seed": 1,
+      "lufs": -16
+    },
+    {
+      "name": "card_flutter_2",
+      "sound": "next/page",
+      "events": 6,
+      "dur": 1.15,
+      "seed": 3,
+      "lufs": -16
+    },
+    {
+      "name": "finale_bloom",
+      "sound": "logo/bloom",
+      "voice": "marimba",
+      "pitch": "D4",
+      "lufs": -14
+    },
+    {
+      "name": "finale_glint",
+      "sound": "shine/blade",
+      "axes": { "bright": 0.25 },
+      "lufs": -18
+    }
+  ]
+}

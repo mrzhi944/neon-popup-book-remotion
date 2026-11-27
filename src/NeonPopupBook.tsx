@@ -9,6 +9,7 @@ import {
 import { GrayCardFlood } from './components/GrayCardFlood';
 import { MechanicalBox } from './components/MechanicalBox';
 import { PopupBookStage } from './components/PopupBookStage';
+import { SoundTrack } from './components/SoundTrack';
 import { SubtitleBar } from './components/SubtitleBar';
 import { WoodTable } from './components/WoodTable';
 import { COLORS } from './theme';
@@ -197,6 +198,9 @@ export const NeonPopupBook: React.FC = () => {
 
       {/* Hand-torn Paper Subtitle Strip */}
       <SubtitleBar />
+
+      {/* Earshot Frame-Accurate Paper-Craft SFX & Warm Studio Bed */}
+      <SoundTrack />
     </AbsoluteFill>
   );
 };
